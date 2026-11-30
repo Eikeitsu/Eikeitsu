@@ -1,4 +1,4 @@
-# 👋 Hi there! I'm Angelxyj! 🔭
+# 👋 Hi there! I'm Eikeitsu! 🔭
 
 <div align='center'><i>
    <h3>
@@ -13,12 +13,12 @@
 
 <br/>
 
-Welcome, You are the ![Visitor Count](https://profile-counter.glitch.me/Angelxyj/count.svg) vistor coming to my HomePage.
+Welcome, You are the ![Visitor Count](https://profile-counter.glitch.me/Eikeitsu/count.svg) vistor coming to my HomePage.
 
 - 👨‍💻 I'm passionate about **JavaScript/TypeScript/Node.js** and always eager to learn new things 🌟.
 - 🛍️ I'm currently working at [IQIYI](https://www.iqiyi.com/) in China.
 - 🤝 I'm always looking to connect with interesting people and collaborate on cool projects.
-- 📖 Check out my [Blog](https://angelxyj.github.io) for more information.
+- 📖 Check out my [Blog](https://eikeitsu.github.io) for more information.
 - 📫 How to reach me xuxiaomo.xyj@gmail.com
 
 <h3 align="left">Connect with me:</h3>
@@ -43,17 +43,17 @@ Welcome, You are the ![Visitor Count](https://profile-counter.glitch.me/Angelxyj
 
 ## 🌟 GitHub Stats
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Angelxyj&hide_title=true&layout=compact&theme=gotham" alt="Angelxyj" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eikeitsu&hide_title=true&layout=compact&theme=gotham" alt="Eikeitsu" />
 
-[![Top Langs](https://github-readme-stats.vercel.app/api?username=Angelxyj&show_icons=true&theme=calm)](https://github-readme-stats.vercel.app/api?username=Angelxyj&show_icons=true&theme=calm)
+[![Top Langs](https://github-readme-stats.vercel.app/api?username=Eikeitsu&show_icons=true&theme=calm)](https://github-readme-stats.vercel.app/api?username=Eikeitsu&show_icons=true&theme=calm)
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://proxy.viki.moe/Angelxyj/Angelxyj/snake/snake-dark.svg?proxy-host=raw.githubusercontent.com">
-  <source media="(prefers-color-scheme: light)" srcset="https://proxy.viki.moe/Angelxyj/Angelxyj/snake/snake.svg?proxy-host=raw.githubusercontent.com">
-  <img alt="github contribution grid snake animation" src="https://proxy.viki.moe/Angelxyj/Angelxyj/snake/snake.svg?proxy-host=raw.githubusercontent.com">
+  <source media="(prefers-color-scheme: dark)" srcset="https://proxy.viki.moe/Eikeitsu/Eikeitsu/snake/snake-dark.svg?proxy-host=raw.githubusercontent.com">
+  <source media="(prefers-color-scheme: light)" srcset="https://proxy.viki.moe/Eikeitsu/Eikeitsu/snake/snake.svg?proxy-host=raw.githubusercontent.com">
+  <img alt="github contribution grid snake animation" src="https://proxy.viki.moe/Eikeitsu/Eikeitsu/snake/snake.svg?proxy-host=raw.githubusercontent.com">
 </picture>
 
-![](https://komarev.com/ghpvc/?username=Angelxyj&color=orange)
+![](https://komarev.com/ghpvc/?username=Eikeitsu&color=orange)
 
 ---
 
